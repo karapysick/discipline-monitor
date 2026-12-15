@@ -1,0 +1,8 @@
+{
+  "objects.onnx": "799c699fb9693b50c774b6aad1e4805b74592cb8efda5e3e1ce6b05eb5ef5cba",
+  "face_recognition_sface.onnx": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+  "coco_part1.onnx": "1df854242df0da5e8b37a9cbda815e1c08d8dca96df7534219d35a790720949a",
+  "food_part1.onnx": "66a5f9da0c314e3c429afe5b8d724f7e1b0370c7fe16c246bea425c0f8e60c33",
+  "face_detection_yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "face_landmarker.task": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+outputs/
+results/
+faces_db*
+faces_sface.json
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pkl
+models/face_recognition_sface.onnx
